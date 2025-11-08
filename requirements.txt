@@ -1,0 +1,29 @@
+# Core dependencies for Annex-Reference Linking RAG System
+
+# Vector Database
+chromadb>=0.4.0
+
+# Embeddings (optional - choose based on your needs)
+# OpenAI embeddings (recommended for production)
+openai>=1.0.0
+
+# HuggingFace embeddings (open-source alternative)
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+torch>=2.0.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Text processing
+regex>=2023.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+
+# Optional: Advanced features
+# pinecone-client>=2.2.0  # Alternative vector DB
+# faiss-cpu>=1.7.4  # Alternative vector DB (CPU version)
+# langchain>=0.1.0  # For advanced LLM orchestration
